@@ -1,0 +1,15 @@
+json
+{
+  "name": "code_aster Cloud Environment",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "simvia.vs-code-aster"
+      ]
+    }
+  }
+}
